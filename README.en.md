@@ -13,7 +13,7 @@
 > [⬇️Download Latest Release](https://github.com/mashukui/xhs_one_spider/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1Z6rHBfExT/) | [🏠Homepage](https://mashukui.github.io/xhs_one_spider/) | [💳Purchase Access](https://mgnb.pro/product/xhs)
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 ## 👋 Overview
