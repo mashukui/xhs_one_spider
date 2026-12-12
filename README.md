@@ -1,6 +1,6 @@
 <div align="center">
 
-# xhs_one_spider
+# 小红书聚合采集软件 · xhs_one_spider
 
 [![Release](https://img.shields.io/github/v/release/mashukui/xhs_one_spider?style=flat)](https://github.com/mashukui/xhs_one_spider/releases) [![下载量](https://img.shields.io/github/downloads/mashukui/xhs_one_spider/total?style=flat&label=Downloads)](https://github.com/mashukui/xhs_one_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/xhs_one_spider?style=flat)](https://github.com/mashukui/xhs_one_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
