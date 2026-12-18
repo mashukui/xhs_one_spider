@@ -16,12 +16,9 @@
 
 - [Features](#features)
 - [Quick Start](#quick-start)
-- [Supported Platforms](#supported-platforms)
 - [Screenshots](#screenshots)
 - [Output Fields](#output-fields)
-- [Technical Notes](#technical-notes)
-- [Pricing](#pricing)
-- [License and Activation Rules](#license-and-activation-rules)
+- [Pricing and License](#pricing-and-license)
 - [Changelog](#changelog)
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
@@ -51,17 +48,31 @@ It is suitable for the following scenarios:
 | Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | logs files |
 
+### Technical Notes
+
+The software is developed in Python. Core modules include:
+
+| Module | Purpose |
+| --- | --- |
+| tkinter | GUI interface |
+| requests | API requests |
+| json | Response parsing |
+| pandas | CSV export |
+| logging | Runtime logging |
+
+The software collects data through interface requests and does not rely on browser automation or RPA-style operations. During collection, results are saved by page by default. The request interval is usually about 1-2 seconds, which helps control the collection pace and reduce data loss caused by unexpected interruptions.
+
 ## Quick Start
 
 1. Open [Releases](https://github.com/mashukui/xhs_one_spider/releases/) and download the latest version.
 2. Extract the package and run the client for your operating system.
 3. Use the built-in cookie helper to configure your cookie.
-4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing)).
+4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing-and-license)).
 5. Select a collection module and enter a keyword, note link, or creator profile link.
 6. Click "Start" and wait for the collection task to finish.
 7. Check the CSV files, image files, and log files in the software directory.
 
-## Supported Platforms
+### Supported Platforms
 
 | Platform | Support |
 | --- | --- |
@@ -163,21 +174,7 @@ Author nickname, author id, author link, page, note title, note id, note link, l
 
 </details>
 
-## Technical Notes
-
-The software is developed in Python. Core modules include:
-
-| Module | Purpose |
-| --- | --- |
-| tkinter | GUI interface |
-| requests | API requests |
-| json | Response parsing |
-| pandas | CSV export |
-| logging | Runtime logging |
-
-The software collects data through interface requests and does not rely on browser automation or RPA-style operations. During collection, results are saved by page by default. The request interval is usually about 1-2 seconds, which helps control the collection pace and reduce data loss caused by unexpected interruptions.
-
-## Pricing
+## Pricing and License
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -188,7 +185,7 @@ The software collects data through interface requests and does not rely on brows
 
 Purchase page: [https://mgnb.pro/product/xhs](https://mgnb.pro/product/xhs)
 
-## License and Activation Rules
+### License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
