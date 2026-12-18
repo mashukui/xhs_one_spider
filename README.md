@@ -10,9 +10,7 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> 小红书数据采集工具 / Xiaohongshu crawler GUI，支持小红书笔记采集、评论采集、博主主页采集、图片下载、CSV 导出和链接转换。
->
-> 支持 Windows/macOS，无需配置 Python 环境；仓库用于软件介绍、版本发布、使用说明和问题反馈，完整源码暂不公开。
+> 小红书爬虫软件，支持搜索笔记、评论、博主笔记采集，以及图片视频下载和链接转换。
 >
 > [下载最新版](https://github.com/mashukui/xhs_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1Z6rHBfExT/) | [产品主页](https://mashukui.github.io/xhs_one_spider/) | [开通使用](https://mgnb.pro/product/xhs)
 

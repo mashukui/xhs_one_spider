@@ -6,9 +6,7 @@
 
 </div>
 
-> Xiaohongshu data collection tool / Xiaohongshu crawler GUI, supporting note collection, comment collection, creator profile note collection, image download, CSV export, and link conversion.
->
-> Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> Xiaohongshu scraper supporting note search, comments, creator profile notes, image/video download, and link conversion.
 >
 > [Download Latest Release](https://github.com/mashukui/xhs_one_spider/releases/) | [Video Demo](https://www.bilibili.com/video/BV1Z6rHBfExT/) | [Homepage](https://mashukui.github.io/xhs_one_spider/) | [Purchase Access](https://mgnb.pro/product/xhs)
 
