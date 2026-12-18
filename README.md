@@ -4,15 +4,13 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/xhs_one_spider?style=flat)](https://github.com/mashukui/xhs_one_spider/releases) [![下载量](https://img.shields.io/github/downloads/mashukui/xhs_one_spider/total?style=flat&label=Downloads)](https://github.com/mashukui/xhs_one_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/xhs_one_spider?style=flat)](https://github.com/mashukui/xhs_one_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
+[下载最新版](https://github.com/mashukui/xhs_one_spider/releases/) · [使用演示](https://www.bilibili.com/video/BV1Z6rHBfExT/) · [产品主页](https://mashukui.github.io/xhs_one_spider/) · [开通使用](https://mgnb.pro/product/xhs)
+
 </div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
-
-> 小红书爬虫软件，支持搜索笔记、评论、博主笔记采集，以及图片视频下载和链接转换。
->
-> [下载最新版](https://github.com/mashukui/xhs_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1Z6rHBfExT/) | [产品主页](https://mashukui.github.io/xhs_one_spider/) | [开通使用](https://mgnb.pro/product/xhs)
 
 ## 目录
 
