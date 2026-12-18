@@ -16,19 +16,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## Overview
-
-`xhs_one_spider` is a desktop GUI tool designed for Xiaohongshu data collection scenarios. It combines search note collection, comment collection, creator profile note collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
-
-It is suitable for the following scenarios:
-
-| Scenario | Description |
-| --- | --- |
-| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related notes |
-| Seeding analysis | Collect keyword-related notes, comments, and interaction data to analyze user interests |
-| Content research | Analyze high-quality creator notes, topic directions, and engagement performance |
-| Xiaohongshu operations | Convert profile links, Xiaohongshu IDs, uids, and note links between different formats |
-
 ## Table of Contents
 
 - [Features](#features)
@@ -43,6 +30,19 @@ It is suitable for the following scenarios:
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
 - [Get the Software](#get-the-software)
+
+## Overview
+
+`xhs_one_spider` is a desktop GUI tool designed for Xiaohongshu data collection scenarios. It combines search note collection, comment collection, creator profile note collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
+
+It is suitable for the following scenarios:
+
+| Scenario | Description |
+| --- | --- |
+| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related notes |
+| Seeding analysis | Collect keyword-related notes, comments, and interaction data to analyze user interests |
+| Content research | Analyze high-quality creator notes, topic directions, and engagement performance |
+| Xiaohongshu operations | Convert profile links, Xiaohongshu IDs, uids, and note links between different formats |
 
 ## Features
 
