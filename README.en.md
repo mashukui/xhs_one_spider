@@ -43,8 +43,9 @@ It is suitable for the following scenarios:
 | --- | --- | --- |
 | Search note collection | Search Xiaohongshu notes by keyword and collect basic note data | CSV, image files |
 | Comment collection | Collect comments from search results or specified note links | CSV |
-| Creator profile note collection | Collect note lists from creator profile links | CSV, image files |
-| Link and uid conversion | Convert between profile links, Xiaohongshu IDs, uids, and note links | CSV |
+| Creator profile note collection | Collect note lists from creator profile links, with a pinned-note include/exclude filter | CSV, image files |
+| Cookie rotation | All collection modules support multiple-cookie rotation | - |
+| Link and uid conversion | Convert between profile links, Xiaohongshu IDs, uids, and note links; supports input text cleaning, cookie rotation, and custom wait | CSV |
 | Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | logs files |
 
@@ -162,15 +163,15 @@ Note link, long note link, page, commenter nickname, commenter id, commenter pro
 ### Creator Profile Note Data
 
 - Collection info: page
-- Author info: author nickname, author id, author profile link
-- Note info: note title, note id, note link, long note link, cover image link, note type, note content
+- Author info: author nickname, author id, author profile link, author avatar
+- Note info: note title, note id, note link, long note link, cover image link, note type, note content, pinned status
 - Interaction data: likes, favorites, comments, shares
 - Time and location: published time, modified time, IP location
 
 <details>
 <summary>View full creator profile note fields</summary>
 
-Author nickname, author id, author link, page, note title, note id, note link, long note link, cover image link, note type, likes, favorites, comments, shares, note content, published time, modified time, IP location
+Author nickname, author id, author link, page, note title, note id, note link, long note link, cover image link, note type, likes, favorites, comments, shares, note content, published time, modified time, IP location, pinned status, author avatar
 
 </details>
 
@@ -195,6 +196,7 @@ Purchase page: [https://mgnb.pro/product/xhs](https://mgnb.pro/product/xhs)
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.7 | 2026-12-24 | Added cookie rotation to all collection modules; creator profile note collection now includes published time, modified time, favorites, comments, shares, note content, IP location, pinned status, and author avatar; added a pinned-note include/exclude filter; link conversion now supports input text cleaning, cookie rotation, and custom wait; comment time range now uses a date-time picker; fixed other known issues |
 | v1.5a3 | 2026-11-04 | Fixed the mp4 download issue; fixed duplicated log entries; improved collection logic and stability |
 | v1.5 | 2026-07-22 | Added watermark-free video download (search / note link / profile homepage); new fields for link conversion |
 | v1.4 | 2026-06-13 | Adapted to the latest API protocol; added cookie rotation; fixed lag in xhs ID to uid conversion |
